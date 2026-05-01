@@ -1,0 +1,18 @@
+2026-05-01 16:13:23,820 - INFO - Order Request: BTCUSDT, BUY, MARKET, 0.001, None
+2026-05-01 16:13:24,852 - INFO - Order Response: {}
+2026-05-01 16:17:33,480 - INFO - Request: BTCUSDT, BUY, MARKET, 0.001, None
+2026-05-01 16:17:33,911 - ERROR - Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-01 16:24:11,899 - INFO - Request: BTCUSDT, BUY, MARKET, 0.001, None
+2026-05-01 16:24:12,517 - ERROR - Error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-01 16:25:23,580 - INFO - Response: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-05-01 16:29:18,070 - INFO - Response: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-05-01 16:29:46,539 - INFO - Response: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-05-01 17:02:57,174 - INFO - Response: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-05-01 17:16:03,523 - INFO - Request: BTCUSDT, BUY, MARKET, 0.001, None
+2026-05-01 17:16:04,524 - INFO - Response: {'orderId': 14163, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'executedQty': 0.001, 'price': 'market'}
+2026-05-01 17:16:45,845 - INFO - Request: BTCUSDT, SELL, LIMIT, 0.001, 40000.0
+2026-05-01 17:16:46,846 - INFO - Response: {'orderId': 41167, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'status': 'NEW', 'executedQty': 0.001, 'price': 40000.0}
+2026-05-01 17:23:41,114 - INFO - Request: BTCUSDT, BUY, MARKET, 0.001, None
+2026-05-01 17:23:42,115 - INFO - Response: {'orderId': 90335, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'executedQty': 0.001, 'price': 'market'}
+2026-05-01 17:24:07,952 - INFO - Request: BTCUSDT, SELL, LIMIT, 0.001, 40000.0
+2026-05-01 17:24:08,954 - INFO - Response: {'orderId': 61425, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'status': 'NEW', 'executedQty': 0.001, 'price': 40000.0}
